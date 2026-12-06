@@ -10,6 +10,25 @@ key the pack no longer has, instead of guessing.
 
 ## Install
 
+macOS or Linux:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/r1tsuu/gtnh-profiles/main/install.sh | bash
+```
+
+Windows (PowerShell):
+
+```powershell
+irm https://raw.githubusercontent.com/r1tsuu/gtnh-profiles/main/install.ps1 | iex
+```
+
+The installer needs git. It installs [Bun](https://bun.sh) if it's missing, clones this repository into
+`~/gtnh-profiles`, installs its dependencies, and links `gtnhp` (and its long name, `gtnh-profiles`) into `~/.bun/bin`.
+It then puts that folder on your PATH and turns on tab completion in your shell's startup file. Run it again to
+update. Set `GTNH_PROFILES_HOME` to install somewhere else; the folder also holds the cache, servers and clients.
+
+### By hand
+
 Needs [Bun](https://bun.sh) 1.4 or later.
 
 ```sh
@@ -25,8 +44,8 @@ Or run it in place with `bun src/cli.ts <command>`.
 
 ### Tab completion
 
-Tab completes commands, flags and profile names (your own too), and leaves folders to your shell. Add one line to
-your shell's startup file:
+Tab completes commands, flags and profile names (your own too), and leaves folders to your shell. The installer
+turns it on; by hand, add one line to your shell's startup file:
 
 | Shell      | File                         | Line                                                       |
 | ---------- | ---------------------------- | ---------------------------------------------------------- |
@@ -34,7 +53,8 @@ your shell's startup file:
 | zsh        | `~/.zshrc`, after `compinit` | `eval "$(gtnhp completion zsh)"`                           |
 | bash       | `~/.bashrc`                  | `eval "$(gtnhp completion bash)"`                          |
 
-Windows PowerShell 5.1 doesn't complete a bare `-` or `--`; type a letter first, as in `--p<Tab>`.
+zsh completes only once `compinit` has run earlier in `~/.zshrc`, as frameworks such as Oh My Zsh do. Windows
+PowerShell 5.1 doesn't complete a bare `-` or `--`; type a letter first, as in `--p<Tab>`.
 
 ## Make a new server
 
