@@ -1,0 +1,33 @@
+{
+  "name": "gtnh-profiles",
+  "version": "0.1.0",
+  "description": "Saved profiles for GT New Horizons servers and Prism instances: make a new server with your configuration, and keep servers and clients matching it.",
+  "license": "MIT",
+  "bin": {
+    "gtnh-profiles": "src/cli.ts",
+    "gtnhp": "src/cli.ts"
+  },
+  "workspaces": [
+    "profiles"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@gtnh-profiles/profiles": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.4",
+    "fflate": "^0.8.3",
+    "oxfmt": "0.79.0",
+    "typescript": "^7.0.2"
+  },
+  "packageManager": "bun@1.4.4"
+}

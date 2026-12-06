@@ -1,0 +1,16 @@
+{
+  "name": "@gtnh-profiles/profiles",
+  "version": "0.1.0",
+  "description": "The built-in server and client profiles of gtnh-profiles.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./ingameinfo": "./ingameinfo.ts",
+    "./servers/*": "./servers/*",
+    "./clients/*": "./clients/*"
+  },
+  "devDependencies": {
+    "gtnh-profiles": "workspace:*"
+  }
+}
