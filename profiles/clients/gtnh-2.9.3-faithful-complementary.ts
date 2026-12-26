@@ -19,6 +19,13 @@ const profile: ClientProfile = {
     sha256: 'dab0362d995f99834b8a08ab97a5de416cb28e091acab49fd4defc2ac84581a1',
   },
   mods: [
+    // Unlimited JourneyMap (cave mapping, radar, Nether/End mapping) instead of the pack's FairPlay jar.
+    {
+      file: 'journeymap-1.7.10-5.2.24-unlimited.jar',
+      sha256: '3c4bd4824733917003c1fe0f808baef08cc0eb69fe9ba482b3efc34cb9d674e2',
+      url: `${modrinth}/lfHFW1mp/versions/5DV1i9AV/journeymap-1.7.10-5.2.24-unlimited.jar`,
+      replaces: /^journeymap-.*\.jar$/i,
+    },
     {
       file: 'worldedit-1.0.2.jar',
       sha256: '0b1327662b816bae06d9d1c25c3eb2950d8a9f403a71fa9f15c2a10ba73b5dcc',

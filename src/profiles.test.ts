@@ -50,6 +50,10 @@ test('the built-in profiles follow the 2.9.3 and 2.9.2 packs: their version keys
   const client293 = await findProfile('clients', 'gtnh-2.9.3-faithful-complementary')
   expect(client293.pack.value).toBe('2.9.3')
   expect(client293.disabledMods).toEqual([{ file: 'darkerer-1.1.0.jar' }])
+  const journeymap = client293.mods.find(
+    (mod) => mod.file === 'journeymap-1.7.10-5.2.24-unlimited.jar',
+  )
+  expect(journeymap?.replaces?.test('journeymap-1.7.10-5.2.24-fairplay.jar')).toBe(true)
 
   const server = await findProfile('servers', 'gtnh-2.9.2-rtg-relaxed')
   expect(server.pack.value).toBe('2.9.2')
