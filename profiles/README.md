@@ -29,7 +29,7 @@ Checked against the 2.9.2 server pack, where every key it edits is present. 2.9.
 
 ### `gtnh-2.9.3-faithful-complementary` (GTNH 2.9.3)
 
-Same Complementary Reimagined shaders, graphics, sound, HUD, Prism settings and mods (with Darkerer turned off) as `gtnh-2.9.2-faithful-complementary`, starting from the official 2.9.3 Prism/MultiMC client download, swapping JourneyMap FairPlay for JourneyMap 5.2.24 Unlimited, installing Modernity (`Modernity-29x-2d265ed.zip`) and Modernity Dark UI (`Modernity-GTNH-Dark-UI-2026-12-24.zip`) alongside Faithful with them disabled by default so default textures stay active, and replacing the remote default server list with only the local server (`127.0.0.1:25565`).
+Same Complementary Reimagined shaders, graphics, sound, HUD, Prism settings and mods (with Darkerer turned off) as `gtnh-2.9.2-faithful-complementary`, starting from the official 2.9.3 Prism/MultiMC client download, swapping JourneyMap FairPlay for JourneyMap 5.2.24 Unlimited, installing Modernity (`Modernity-29x-2d265ed.zip`) and Modernity Dark UI (`Modernity-GTNH-Dark-UI-2026-12-24.zip`) with companion mods `myctmlib-1.6.2-292.jar` and `Textures_Patcher-1.0.8-release-93de93f.jar` (all base texture packs disabled by default so default textures stay active), and replacing the remote default server list with only the local server (`127.0.0.1:25565`).
 
 ### `gtnh-2.9.2-faithful-complementary` (GTNH 2.9.2)
 

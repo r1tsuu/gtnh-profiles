@@ -41,6 +41,19 @@ const profile: ClientProfile = {
       source:
         'https://www.curseforge.com/minecraft/mc-mods/worldeditcui-forge-edition/files/2390420 (WorldEdit CUI Forge Edition by Hexosse)',
     },
+    // Companion mods for Modernity: connected textures (MyCTMLib) and texture patching (Textures-Patcher).
+    {
+      file: 'myctmlib-1.6.2-292.jar',
+      sha256: '4696735ea992a5d2fb228e27fa47d9152c98379dfcb57e3f85ea370c6688dd50',
+      url: `${github}/GTNotLeisure/MyCTMLib/releases/download/1.6.2-292/myctmlib-1.6.2-292.jar`,
+      replaces: /^myctmlib-.*\.jar$/i,
+    },
+    {
+      file: 'Textures_Patcher-1.0.8-release-93de93f.jar',
+      sha256: 'e8e0f23cacf190167832d9c6b8f36658e7e282dd64598995f7454aacbdb832b7',
+      url: `${github}/ModernityGTNH/Textures-Patcher/releases/download/1.0.8/Textures_Patcher-1.0.8-release-93de93f.jar`,
+      replaces: /^Textures_Patcher-.*\.jar$/i,
+    },
   ],
   // Darkerer makes nights and caves pitch black. It ships with the pack, turned off here.
   disabledMods: [{ file: 'darkerer-1.1.0.jar' }],
