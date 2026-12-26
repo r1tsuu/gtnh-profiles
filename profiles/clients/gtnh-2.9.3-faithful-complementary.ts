@@ -56,6 +56,11 @@ const profile: ClientProfile = {
       url: `${github}/ModernityGTNH/Modernity-GTNH/releases/download/weekly-29x-2026-12-25/Modernity-29x-2d265ed.zip`,
     },
     {
+      file: 'Modernity-GTNH-Dark-UI-2026-12-24.zip',
+      sha256: 'd161706a8fc86f4a44727bfee99f2c314ec70cb0f6a6f4c99ae24575630e5b9a',
+      url: `${github}/ModernityGTNH/Modernity-GTNH-Dark-UI/releases/download/weekly-2026-12-24/Modernity-GTNH-Dark-UI-2026-12-24.zip`,
+    },
+    {
       file: 'Realistic Sky GT New Horizons.zip',
       sha256: '7d006f8603e014acdf8ec0d15717039c6f3f4caec50984bfe9911ae3a7ba7981',
       source: 'the GTNH Discord',
