@@ -7,6 +7,10 @@ of another pack version, so a new pack release gets a new file.
 
 ## Server profiles
 
+### `gtnh-2.9.3-rtg-relaxed` (GTNH 2.9.3)
+
+Same RTG + Climate Control and relaxed ruleset as `gtnh-2.9.2-rtg-relaxed`, updated for the 2.9.3 server pack (`rwg2-2.0.10.jar`) with Darkerer (`darkerer-1.1.0.jar`) also turned off.
+
 ### `gtnh-2.9.2-rtg-relaxed` (GTNH 2.9.2)
 
 - **Terrain:** Realistic Terrain Generation with Climate Control, following the GTNH wiki's guide: the GTNH forks of
@@ -22,6 +26,10 @@ Checked against the 2.9.2 server pack, where every key it edits is present. 2.9.
 `rwg2_continents`; the profile sets it to `RTG`.
 
 ## Client profiles
+
+### `gtnh-2.9.3-faithful-complementary` (GTNH 2.9.3)
+
+Same resource packs, Complementary Reimagined shaders, graphics, sound, HUD, Prism settings and mods (with Darkerer turned off) as `gtnh-2.9.2-faithful-complementary`, starting from the official 2.9.3 Prism/MultiMC client download.
 
 ### `gtnh-2.9.2-faithful-complementary` (GTNH 2.9.2)
 

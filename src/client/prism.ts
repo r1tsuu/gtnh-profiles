@@ -9,7 +9,17 @@ export function prismDataDirectory(env: Record<string, string | undefined> = Bun
     return join(env.APPDATA ?? join(homedir(), 'AppData', 'Roaming'), 'PrismLauncher')
   if (process.platform === 'darwin')
     return join(homedir(), 'Library', 'Application Support', 'PrismLauncher')
-  return join(env.XDG_DATA_HOME ?? join(homedir(), '.local', 'share'), 'PrismLauncher')
+  const native = join(env.XDG_DATA_HOME ?? join(homedir(), '.local', 'share'), 'PrismLauncher')
+  if (env.XDG_DATA_HOME || existsSync(native)) return native
+  const flatpak = join(
+    homedir(),
+    '.var',
+    'app',
+    'org.prismlauncher.PrismLauncher',
+    'data',
+    'PrismLauncher',
+  )
+  return existsSync(flatpak) ? flatpak : native
 }
 
 /** The folder Prism keeps its instances in: `InstanceDir` in `prismlauncher.cfg`, relative to Prism's folder. */

@@ -36,7 +36,21 @@ test('every built-in client profile enables and loads only packs it lists', () =
   }
 })
 
-test('the built-in profiles follow the 2.9.2 pack: its version key, its server, and its RWG jars', async () => {
+test('the built-in profiles follow the 2.9.3 and 2.9.2 packs: their version keys, servers, and disabled jars', async () => {
+  const server293 = await findProfile('servers', 'gtnh-2.9.3-rtg-relaxed')
+  expect(server293.pack.value).toBe('2.9.3')
+  expect(server293.server.url).toContain('GT_New_Horizons_2.9.3_Server')
+  expect(server293.disabledMods).toEqual([
+    { file: 'RWG-alpha-1.5.3.jar' },
+    { file: 'rwg2-2.0.10.jar' },
+    { file: 'darkerer-1.1.0.jar' },
+  ])
+  expect(server293.mods.map((mod) => mod.file)).toContain('worldedit-1.0.2.jar')
+
+  const client293 = await findProfile('clients', 'gtnh-2.9.3-faithful-complementary')
+  expect(client293.pack.value).toBe('2.9.3')
+  expect(client293.disabledMods).toEqual([{ file: 'darkerer-1.1.0.jar' }])
+
   const server = await findProfile('servers', 'gtnh-2.9.2-rtg-relaxed')
   expect(server.pack.value).toBe('2.9.2')
   expect(server.server.url).toContain('GT_New_Horizons_2.9.2_Server')
@@ -79,7 +93,9 @@ test("a user's folder adds its profiles after the built-in ones and skips helper
 })
 
 test('an unknown name lists the known ones, and a reused name is refused', async () => {
-  await expect(findProfile('servers', 'nope')).rejects.toThrow(/Known: gtnh-2\.9\.2-rtg-relaxed/)
+  await expect(findProfile('servers', 'nope')).rejects.toThrow(
+    /Known: gtnh-2\.9\.3-rtg-relaxed, gtnh-2\.9\.2-rtg-relaxed/,
+  )
   const folder = await userFolder('gtnh-2.9.2-rtg-relaxed')
   await expect(allProfiles('servers', folder)).rejects.toThrow(/Two server profiles/)
 })

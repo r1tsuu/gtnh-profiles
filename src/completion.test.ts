@@ -39,7 +39,11 @@ test("suggests a command's own flags and the global ones, without those already 
 
 test('suggests the profile names of the right kind, filtered by what is typed', async () => {
   expect(await complete(['server', 'new', 'x', '--profile'], '', env)).toEqual([
+    'gtnh-2.9.3-rtg-relaxed',
     'gtnh-2.9.2-rtg-relaxed',
+  ])
+  expect(await complete(['client', 'apply', 'x', '--profile'], 'gtnh-2.9.3', env)).toEqual([
+    'gtnh-2.9.3-faithful-complementary',
   ])
   expect(await complete(['client', 'apply', 'x', '--profile'], 'gtnh-2.9.2', env)).toEqual([
     'gtnh-2.9.2-faithful-complementary',
@@ -47,6 +51,7 @@ test('suggests the profile names of the right kind, filtered by what is typed', 
   expect(await complete(['client', 'apply', 'x', '--profile'], 'other', env)).toEqual([])
   // The flag may come before the folder.
   expect(await complete(['server', 'new', '--profile'], 'gtnh', env)).toEqual([
+    'gtnh-2.9.3-rtg-relaxed',
     'gtnh-2.9.2-rtg-relaxed',
   ])
 })
