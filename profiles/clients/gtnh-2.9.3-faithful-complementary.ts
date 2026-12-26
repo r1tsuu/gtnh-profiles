@@ -51,6 +51,11 @@ const profile: ClientProfile = {
       url: `${github}/Ethryan/GTNH-Faithful-Textures/releases/download/2.2.0/GTNH-Faithful-x32.v2.2.0-Reupload.zip`,
     },
     {
+      file: 'Modernity-29x-2d265ed.zip',
+      sha256: 'af8cc4dee95ff99650d329e353abf10431c2fcf6d780d1124291c01d65f2b908',
+      url: `${github}/ModernityGTNH/Modernity-GTNH/releases/download/weekly-29x-2026-12-25/Modernity-29x-2d265ed.zip`,
+    },
+    {
       file: 'Realistic Sky GT New Horizons.zip',
       sha256: '7d006f8603e014acdf8ec0d15717039c6f3f4caec50984bfe9911ae3a7ba7981',
       source: 'the GTNH Discord',
@@ -71,9 +76,8 @@ const profile: ClientProfile = {
       url: `${github}/S4mpsa/Glass-UI/releases/download/v1.2/Glass.UI.v1.2.zip`,
     },
   ],
-  // GTNH's own packs sit above Faithful, so its textures don't hide their animated ones.
+  // Keep default GTNH textures active by default; Faithful and Modernity stay installed for optional toggling.
   enabledResourcePacks: [
-    'GTNH-Faithful-x32.v2.2.0-Reupload.zip',
     'Realistic Sky GT New Horizons.zip',
     'quieter-chests-0.5.zip',
     'GTNH-OutlinedOres.2.1.zip',
