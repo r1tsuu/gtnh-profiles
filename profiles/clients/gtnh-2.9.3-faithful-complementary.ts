@@ -90,6 +90,21 @@ const profile: ClientProfile = {
   // InGame Info XML's HUD, cut down to year, day, time, position and ore chunks, humidity, warp and frame rate.
   files: [{ path: 'config/InGameInfoXML/InGameInfo.xml', content: hud }],
   edits: [
+    // Replace GTNH's remote default server list with only the local server.
+    {
+      kind: 'cfg',
+      path: 'config/defaultserverlist.cfg',
+      category: ['general'],
+      key: 'useURL',
+      value: 'false',
+    },
+    {
+      kind: 'cfg',
+      path: 'config/defaultserverlist.cfg',
+      category: ['general'],
+      key: 'servers',
+      value: ['127.0.0.1:25565|Local'],
+    },
     // The HUD's offset from the top left corner, in GUI pixels: a little in from the edge, and above the pack's 50.
     {
       kind: 'cfg',

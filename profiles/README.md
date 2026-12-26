@@ -29,7 +29,7 @@ Checked against the 2.9.2 server pack, where every key it edits is present. 2.9.
 
 ### `gtnh-2.9.3-faithful-complementary` (GTNH 2.9.3)
 
-Same resource packs, Complementary Reimagined shaders, graphics, sound, HUD, Prism settings and mods (with Darkerer turned off) as `gtnh-2.9.2-faithful-complementary`, starting from the official 2.9.3 Prism/MultiMC client download and swapping JourneyMap FairPlay for JourneyMap 5.2.24 Unlimited.
+Same resource packs, Complementary Reimagined shaders, graphics, sound, HUD, Prism settings and mods (with Darkerer turned off) as `gtnh-2.9.2-faithful-complementary`, starting from the official 2.9.3 Prism/MultiMC client download, swapping JourneyMap FairPlay for JourneyMap 5.2.24 Unlimited, and replacing the remote default server list with only the local server (`127.0.0.1:25565`).
 
 ### `gtnh-2.9.2-faithful-complementary` (GTNH 2.9.2)
 
